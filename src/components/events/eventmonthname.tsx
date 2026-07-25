@@ -1,5 +1,5 @@
-import { Event } from "@/types/event";
-import { EventListItem } from "@/components/events/EventListItem";
+import { Event } from "../../types/events";
+import { EventListItem } from "@/components/home/eventlist";
 
 interface EventMonthSectionProps {
   month: string;
